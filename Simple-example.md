@@ -1,4 +1,4 @@
-# A very simple example of how to use Æsh-Readline
+### A very simple example of how to use Æsh-Readline on a local terminal
 
 In this example we'll just print out the input we get from the user and exit when the user types `exit`
 
