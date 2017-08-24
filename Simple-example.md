@@ -1,6 +1,6 @@
 # A very simple example of how to use Æsh-Readline
 
-In this example we'll just print out the input we get from the user and exit when the user types > exit
+In this example we'll just print out the input we get from the user and exit when the user types `exit`
 
     import org.aesh.readline.Readline;
     import org.aesh.readline.ReadlineBuilder;
